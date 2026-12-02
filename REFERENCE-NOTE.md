@@ -1,0 +1,1 @@
+This diary is independently drafted for FoodieHub. The FreshCart repository was used as a structural reference for daily session logs and weekly summaries; its project-specific content has not been copied. Check the original repository's licence before reusing its text or code.
